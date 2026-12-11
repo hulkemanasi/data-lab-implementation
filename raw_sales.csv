@@ -1,0 +1,1013 @@
+order_id,order_date,region,product,category,unit_price,quantity,discount_pct,customer_rating
+1001,2026-11-17,West,Notebook Pack,Stationery,260.8,2,0,5.0
+1002,2026-01-23,East,T-Shirt,Clothing,582.85,2,5,4.0
+1003,2026-05-26,North,Notebook Pack,Stationery,267.59,3,0,4.0
+1004,2026-06-17,East,Notebook Pack,Stationery,237.05,4,10,5.0
+1005,2026-10-19,North,Headphones,Electronics,2519.2,2,15,5.0
+1006,2026-02-17,East,Pen Set,Stationery,140.52,4,0,2.0
+1007,2026-06-08,East,Notebook Pack,Stationery,249.77,4,0,5.0
+1008,2026-02-25,North,Notebook Pack,Stationery,232.62,1,5,2.0
+1009,2026-10-15,North,Headphones,Electronics,2330.79,5,10,4.0
+1010,2026-08-19,East,T-Shirt,Clothing,613.47,1,5,4.0
+1011,2026-07-01,North,T-Shirt,Clothing,571.65,4,0,5.0
+1012,2026-05-24,West,Pen Set,Stationery,140.17,3,5,3.0
+1013,2026-02-25,East,Jacket,Clothing,3257.86,4,5,3.0
+1014,2026-12-03,East,Notebook Pack,Stationery,227.15,4,0,5.0
+1015,2026-08-25,North,T-Shirt,Clothing,607.82,4,0,3.0
+1016,2026-04-27,East,Office Chair,Furniture,7067.57,4,20,4.0
+1017,2026-10-04,West,Jeans,Clothing,1425.18,5,0,5.0
+1018,2026-09-23,North,Headphones,Electronics,2476.39,4,0,4.0
+1019,2026-09-20,South,Notebook Pack,Stationery,229.39,5,0,3.0
+1020,2026-06-18,North,Jacket,Clothing,3132.76,3,5,
+1021,2026-04-21,South,Notebook Pack,Stationery,236.08,2,5,5.0
+1022,2026-08-29,East,T-Shirt,Clothing,563.21,2,0,4.0
+1023,2026-08-29,South,Pen Set,Stationery,144.45,4,5,2.0
+1024,2026-08-07,South,Pen Set,Stationery,162.07,3,10,3.0
+1025,2026-01-27,South,Notebook Pack,Stationery,264.82,1,0,4.0
+1026,2026-06-22,North,Smartphone,Electronics,19608.81,2,15,5.0
+1027,2026-08-13,North,T-Shirt,Clothing,618.24,5,0,3.0
+1028,2026-12-13,West,Headphones,Electronics,2581.46,4,0,1.0
+1029,2026-07-11,East,Smartphone,Electronics,17928.11,4,20,4.0
+1030,2026-05-06,South,Notebook Pack,Stationery,270.26,1,15,2.0
+1031,2026-07-22,West,Notebook Pack,Stationery,250.54,1,0,
+1032,2026-03-06,North,Pen Set,Stationery,145.65,2,15,5.0
+1033,2026-02-03,North,Bookshelf,Furniture,5140.38,5,5,5.0
+1034,2026-09-05,North,T-Shirt,Clothing,605.54,3,0,2.0
+1035,2026-10-02,West,T-Shirt,Clothing,554.88,4,15,4.0
+1036,2026-11-05,East,Smartphone,Electronics,17613.81,3,10,3.0
+1037,2026-08-02,East,Headphones,Electronics,2406.66,3,0,3.0
+1038,2026-01-15,North,T-Shirt,Clothing,641.62,4,10,4.0
+1039,2026-12-27,North,Office Chair,Furniture,6830.38,5,0,4.0
+1040,2026-06-14,East,Jacket,Clothing,3192.93,3,0,5.0
+1041,2026-04-16,South,T-Shirt,Clothing,593.09,3,20,5.0
+1042,2026-11-22,West,Notebook Pack,Stationery,262.68,5,5,3.0
+1043,2026-09-30,East,Notebook Pack,Stationery,231.76,2,5,5.0
+1044,2026-10-01,South,Bookshelf,Furniture,5424.65,5,5,4.0
+1045,2026-04-12,East,Notebook Pack,Stationery,249.03,3,5,3.0
+1046,2026-12-29,West,Notebook Pack,Stationery,237.99,5,0,5.0
+1047,2026-06-15,South,T-Shirt,Clothing,568.98,3,20,1.0
+1048,2026-07-13,East,Study Table,Furniture,8577.14,4,10,
+1049,2026-10-02,West,Notebook Pack,Stationery,243.34,2,10,5.0
+1050,2026-08-29,North,Headphones,Electronics,2608.76,4,5,3.0
+1051,2026-03-04,West,Smartphone,Electronics,19618.57,2,0,5.0
+1052,2026-04-21,North,Laptop,Electronics,56859.41,4,0,3.0
+1053,2026-05-12,East,Notebook Pack,Stationery,252.36,4,0,5.0
+1054,2026-12-12,West,Jacket,Clothing,2969.16,3,0,2.0
+1055,2026-09-18,East,Notebook Pack,Stationery,266.41,3,10,3.0
+1056,2026-05-14,South,Notebook Pack,Stationery,267.48,2,15,4.0
+1057,2026-09-26,East,T-Shirt,Clothing,575.16,4,0,5.0
+1058,2026-09-27,North,Jeans,Clothing,1636.03,3,0,3.0
+1059,2026-05-24,North,Headphones,Electronics,2447.56,3,10,
+1060,2026-05-28,North,Headphones,Electronics,2650.04,1,0,3.0
+1061,2026-11-23,East,Jacket,Clothing,3280.09,1,20,4.0
+1062,2026-07-25,South,T-Shirt,Clothing,624.44,1,0,4.0
+1063,2026-02-24,North,Jeans,Clothing,1398.47,5,0,2.0
+1064,2026-09-20,West,Notebook Pack,Stationery,254.31,5,0,5.0
+1065,2026-08-04,South,Jacket,Clothing,2771.27,1,20,4.0
+1066,2026-07-05,South,Jeans,Clothing,1586.74,1,0,4.0
+1067,2026-11-02,South,Jeans,Clothing,1434.39,4,10,4.0
+1068,2026-10-02,North,Bookshelf,Furniture,5195.21,3,0,4.0
+1069,2026-05-01,East,Laptop,Electronics,59510.99,2,0,4.0
+1070,2026-06-03,South,T-Shirt,Clothing,561.72,4,15,5.0
+1071,2026-03-11,North,Office Chair,Furniture,6850.0,2,0,4.0
+1072,2026-08-25,West,T-Shirt,Clothing,617.65,1,0,4.0
+1073,2026-05-27,West,Notebook Pack,Stationery,245.98,2,5,
+1074,2026-05-05,East,Office Chair,Furniture,6544.75,5,15,4.0
+1075,2026-10-09,West,Headphones,Electronics,2264.54,4,0,4.0
+1076,2026-05-29,West,Study Table,Furniture,8831.88,1,0,4.0
+1077,2026-06-19,South,Study Table,Furniture,9268.58,3,20,4.0
+1078,2026-06-10,East,Jacket,Clothing,3044.39,5,10,5.0
+1079,2026-04-05,East,Jeans,Clothing,1396.87,5,15,5.0
+1080,2026-02-15,North,Notebook Pack,Stationery,247.53,4,10,5.0
+1081,2026-10-29,North,Jacket,Clothing,2921.68,1,10,5.0
+1082,2026-02-03,North,T-Shirt,Clothing,572.9,2,0,4.0
+1083,2026-04-29,East,Notebook Pack,Stationery,261.46,2,0,5.0
+1084,2026-09-01,West,Smartphone,Electronics,17314.75,1,10,3.0
+1085,2026-02-17,East,Laptop,Electronics,55441.56,1,10,4.0
+1086,2026-08-28,South,Headphones,Electronics,2711.61,2,20,3.0
+1087,2026-09-25,North,Notebook Pack,Stationery,251.96,3,5,1.0
+1088,2026-08-30,South,T-Shirt,Clothing,614.04,2,0,5.0
+1089,2026-04-22,South,Smartphone,Electronics,16463.69,3,5,5.0
+1090,2026-01-08,West,Jeans,Clothing,1403.44,2,10,4.0
+1091,2026-11-20,West,Smartphone,Electronics,16563.42,1,5,3.0
+1092,2026-10-23,West,Notebook Pack,Stationery,263.24,5,10,4.0
+1093,2026-10-21,West,T-Shirt,Clothing,640.31,3,5,4.0
+1094,2026-03-14,West,T-Shirt,Clothing,562.37,2,0,5.0
+1095,2026-03-01,South,Bookshelf,Furniture,4719.27,5,5,5.0
+1096,2026-10-12,North,Jacket,Clothing,2893.92,5,10,4.0
+1097,2026-12-10,North,T-Shirt,Clothing,610.93,5,15,3.0
+1098,2026-11-11,South,Headphones,Electronics,2560.9,1,5,3.0
+1099,2026-10-02,North,Headphones,Electronics,2593.38,4,5,2.0
+1100,2026-04-01,North,Pen Set,Stationery,162.16,5,5,4.0
+1101,2026-11-30,West,Pen Set,Stationery,143.85,5,5,1.0
+1102,2026-09-01,North,Notebook Pack,Stationery,257.94,2,0,2.0
+1103,2026-03-04,West,Study Table,Furniture,9107.5,5,15,3.0
+1104,2026-02-17,East,Pen Set,Stationery,144.18,3,15,3.0
+1105,2026-11-14,East,Notebook Pack,Stationery,270.37,3,5,5.0
+1106,2026-04-11,East,Notebook Pack,Stationery,229.77,3,5,2.0
+1107,2026-10-07,South,T-Shirt,Clothing,625.44,4,0,5.0
+1108,2026-02-20,East,Study Table,Furniture,9410.17,1,5,3.0
+1109,2026-04-13,North,Headphones,Electronics,2707.66,3,5,2.0
+1110,2026-04-14,West,Pen Set,Stationery,150.56,5,10,1.0
+1111,2026-04-13,South,T-Shirt,Clothing,578.59,3,0,5.0
+1112,2026-09-04,North,Smartphone,Electronics,19179.87,2,10,3.0
+1113,2026-11-30,East,Bookshelf,Furniture,5270.81,1,0,4.0
+1114,2026-11-29,East,Jeans,Clothing,1500.09,3,10,2.0
+1115,2026-09-28,South,Smartphone,Electronics,18964.29,4,10,5.0
+1116,2026-03-15,East,Notebook Pack,Stationery,238.39,3,0,3.0
+1117,2026-10-16,North,Notebook Pack,Stationery,254.48,5,5,4.0
+1118,2026-07-17,East,Notebook Pack,Stationery,268.26,4,15,5.0
+1119,2026-07-19,North,T-Shirt,Clothing,578.16,3,10,3.0
+1120,2026-10-02,North,Jacket,Clothing,2990.13,1,0,3.0
+1121,2026-10-08,North,Jeans,Clothing,1635.31,3,5,5.0
+1122,2026-12-14,South,Jacket,Clothing,3178.93,1,0,3.0
+1123,2026-08-01,South,Headphones,Electronics,2693.52,4,10,1.0
+1124,2026-11-11,South,T-Shirt,Clothing,586.23,1,10,4.0
+1125,2026-09-30,North,Headphones,Electronics,2748.25,5,0,1.0
+1126,2026-04-04,North,Jeans,Clothing,1395.77,2,10,5.0
+1127,2026-04-23,South,Bookshelf,Furniture,5018.77,3,10,4.0
+1128,2026-08-17,North,Smartphone,Electronics,17925.38,1,10,
+1129,2026-01-24,East,Headphones,Electronics,2649.22,2,0,3.0
+1130,2026-04-27,West,Jeans,Clothing,1622.59,5,0,4.0
+1131,2026-09-20,South,Smartphone,Electronics,18832.1,2,5,4.0
+1132,2026-12-23,West,Pen Set,Stationery,153.8,3,0,2.0
+1133,2026-07-09,North,Jeans,Clothing,1478.23,5,5,5.0
+1134,2026-05-26,North,T-Shirt,Clothing,601.24,4,0,4.0
+1135,2026-06-10,East,Jeans,Clothing,1502.79,1,0,5.0
+1136,2026-09-08,East,Laptop,Electronics,49724.05,2,10,3.0
+1137,2026-07-18,West,Pen Set,Stationery,150.09,2,0,3.0
+1138,2026-01-09,North,Jeans,Clothing,1606.79,2,10,5.0
+1139,2026-07-16,East,Notebook Pack,Stationery,260.46,2,0,5.0
+1140,2026-05-27,South,Headphones,Electronics,2647.85,3,5,4.0
+1141,2026-09-13,South,Jeans,Clothing,1467.15,2,0,1.0
+1142,2026-10-01,North,Jeans,Clothing,1508.69,2,10,5.0
+1143,2026-12-18,West,Pen Set,Stationery,136.0,3,10,3.0
+1144,2026-08-11,North,Jeans,Clothing,1464.9,2,0,4.0
+1145,2026-05-13,West,T-Shirt,Clothing,596.93,2,10,4.0
+1146,2026-06-12,East,Study Table,Furniture,8559.38,3,0,2.0
+1147,2026-03-06,East,Bookshelf,Furniture,4531.24,5,5,2.0
+1148,2026-12-08,East,Jeans,Clothing,1557.12,3,0,1.0
+1149,2026-11-06,West,T-Shirt,Clothing,592.21,3,5,5.0
+1150,2026-11-08,North,Laptop,Electronics,54072.46,5,0,3.0
+1151,2026-04-30,North,Notebook Pack,Stationery,237.5,4,15,4.0
+1152,2026-04-28,East,Pen Set,Stationery,151.13,2,5,5.0
+1153,2026-11-09,South,Smartphone,Electronics,17776.9,2,5,4.0
+1154,2026-07-18,North,Jeans,Clothing,1492.2,3,0,4.0
+1155,2026-09-15,North,Headphones,Electronics,2540.44,3,0,4.0
+1156,2026-06-28,South,Jacket,Clothing,2703.79,1,0,4.0
+1157,2026-06-11,North,Study Table,Furniture,9733.85,1,15,4.0
+1158,2026-08-19,North,Jacket,Clothing,2742.65,2,10,5.0
+1159,2026-10-24,West,Notebook Pack,Stationery,247.55,5,0,5.0
+1160,2026-11-26,South,Notebook Pack,Stationery,235.37,4,10,4.0
+1161,2026-10-23,West,Headphones,Electronics,2511.89,5,5,4.0
+1162,2026-03-31,West,Pen Set,Stationery,143.41,1,0,5.0
+1163,2026-05-28,North,Office Chair,Furniture,7504.01,3,5,3.0
+1164,2026-11-30,East,Laptop,Electronics,53859.96,3,0,5.0
+1165,2026-12-15,East,Jeans,Clothing,1541.63,3,0,3.0
+1166,2026-12-04,East,T-Shirt,Clothing,569.87,3,10,5.0
+1167,2026-04-26,North,Notebook Pack,Stationery,225.97,2,0,5.0
+1168,2026-11-04,North,Notebook Pack,Stationery,245.21,1,15,4.0
+1169,2026-10-22,North,Bookshelf,Furniture,5036.49,5,10,3.0
+1170,2026-12-24,East,Pen Set,Stationery,148.79,5,15,5.0
+1171,2026-01-08,West,Study Table,Furniture,9831.63,1,10,4.0
+1172,2026-09-29,East,Jeans,Clothing,1562.05,3,15,4.0
+1173,2026-12-30,East,Office Chair,Furniture,7693.94,3,0,4.0
+1174,2026-10-07,West,Pen Set,Stationery,143.85,4,5,4.0
+1175,2026-03-27,East,Smartphone,Electronics,19040.59,5,5,4.0
+1176,2026-10-06,North,Headphones,Electronics,2527.78,3,15,3.0
+1177,2026-02-08,West,T-Shirt,Clothing,613.41,4,0,4.0
+1178,2026-06-25,South,Pen Set,Stationery,164.58,5,5,5.0
+1179,2026-08-17,North,Pen Set,Stationery,154.62,5,10,1.0
+1180,2026-06-16,South,Notebook Pack,Stationery,269.94,2,0,4.0
+1181,2026-09-13,West,Pen Set,Stationery,156.77,5,15,4.0
+1182,2026-03-29,North,Pen Set,Stationery,138.82,3,0,
+1183,2026-08-10,South,Jeans,Clothing,1559.83,1,0,4.0
+1184,2026-08-24,North,Bookshelf,Furniture,4984.32,4,5,5.0
+1185,2026-11-17,North,Notebook Pack,Stationery,270.94,5,5,3.0
+1186,2026-04-16,North,Jacket,Clothing,3184.1,2,0,4.0
+1187,2026-04-22,East,T-Shirt,Clothing,552.5,3,0,5.0
+1188,2026-04-05,West,Headphones,Electronics,2316.96,2,0,5.0
+1189,2026-06-18,North,Notebook Pack,Stationery,228.48,1,10,4.0
+1190,2026-08-02,North,Study Table,Furniture,8987.84,5,15,4.0
+1191,2026-05-13,North,Pen Set,Stationery,137.42,1,5,4.0
+1192,2026-05-30,North,Office Chair,Furniture,7313.15,3,0,2.0
+1193,2026-04-15,South,Headphones,Electronics,2526.18,1,5,5.0
+1194,2026-03-21,East,Notebook Pack,Stationery,266.79,4,15,5.0
+1195,2026-08-28,East,Smartphone,Electronics,17207.26,5,10,4.0
+1196,2026-10-25,South,Smartphone,Electronics,18068.91,4,0,3.0
+1197,2026-04-17,South,Jeans,Clothing,1385.24,4,0,4.0
+1198,2026-11-11,North,Pen Set,Stationery,161.54,5,15,3.0
+1199,2026-07-28,North,Smartphone,Electronics,16830.02,5,15,5.0
+1200,2026-03-03,West,Bookshelf,Furniture,4602.36,5,0,4.0
+1201,2026-05-14,East,Notebook Pack,Stationery,235.25,2,15,3.0
+1202,2026-01-03,West,Pen Set,Stationery,159.19,3,0,4.0
+1203,2026-01-15,West,Jeans,Clothing,1381.74,5,0,5.0
+1204,2026-05-03,East,Smartphone,Electronics,18411.94,2,10,3.0
+1205,2026-06-15,West,Laptop,Electronics,57707.99,4,5,4.0
+1206,2026-10-19,South,Office Chair,Furniture,7351.51,1,5,4.0
+1207,2026-11-13,North,Headphones,Electronics,2345.03,5,15,3.0
+1208,2026-11-03,North,Jacket,Clothing,2736.97,4,15,4.0
+1209,2026-03-27,North,Headphones,Electronics,2474.4,4,0,4.0
+1210,2026-02-20,,Jeans,Clothing,1410.75,5,10,3.0
+1211,2026-09-13,South,Notebook Pack,Stationery,259.96,2,10,3.0
+1212,2026-10-10,East,Jeans,Clothing,1457.01,3,5,5.0
+1213,2026-08-09,West,Smartphone,Electronics,17817.67,5,20,3.0
+1214,2026-02-12,East,Notebook Pack,Stationery,230.67,1,10,4.0
+1215,2026-02-12,North,Notebook Pack,Stationery,253.38,5,0,4.0
+1216,2026-05-23,East,Notebook Pack,Stationery,234.28,2,0,5.0
+1217,2026-06-14,South,Headphones,Electronics,2589.49,3,15,5.0
+1218,2026-12-31,North,Headphones,Electronics,2285.58,3,20,5.0
+1219,2026-04-15,North,Pen Set,Stationery,164.28,4,0,4.0
+1220,2026-03-12,South,T-Shirt,Clothing,622.14,5,0,4.0
+1221,2026-10-19,North,Bookshelf,Furniture,4681.73,2,10,4.0
+1222,2026-02-26,West,Jeans,Clothing,1354.23,1,0,4.0
+1223,2026-01-10,East,Jacket,Clothing,2900.68,3,0,4.0
+1224,2026-06-04,East,Pen Set,Stationery,139.58,4,15,3.0
+1225,2026-05-27,North,Study Table,Furniture,8493.14,4,15,4.0
+1226,2026-10-31,West,Pen Set,Stationery,161.18,4,15,4.0
+1227,2026-11-17,East,Laptop,Electronics,56135.25,2,10,1.0
+1228,2026-12-07,North,Jeans,Clothing,1402.94,5,0,3.0
+1229,2026-10-06,East,Jacket,Clothing,3034.0,1,15,5.0
+1230,2026-12-24,South,Headphones,Electronics,2377.89,1,0,4.0
+1231,2026-08-19,South,Smartphone,Electronics,19714.32,1,0,5.0
+1232,2026-10-31,North,T-Shirt,Clothing,543.93,5,15,4.0
+1233,2026-12-09,South,Pen Set,Stationery,156.97,1,10,5.0
+1234,2026-02-20,North,Jeans,Clothing,1581.9,4,15,5.0
+1235,2026-08-03,North,Pen Set,Stationery,137.01,5,0,2.0
+1236,2026-10-16,North,Notebook Pack,Stationery,233.59,4,20,5.0
+1237,2026-04-02,West,T-Shirt,Clothing,586.12,5,10,1.0
+1238,2026-04-09,North,Notebook Pack,Stationery,268.41,1,10,4.0
+1239,2026-06-23,South,Laptop,Electronics,55407.0,3,15,5.0
+1240,2026-11-19,South,Headphones,Electronics,2577.65,3,0,4.0
+1241,2026-03-23,West,Notebook Pack,Stationery,264.15,4,10,4.0
+1242,2026-08-31,South,Notebook Pack,Stationery,266.41,4,10,4.0
+1243,2026-11-25,West,Office Chair,Furniture,6966.8,3,10,2.0
+1244,2026-02-10,North,Jeans,Clothing,1502.64,2,15,1.0
+1245,2026-09-17,North,Jacket,Clothing,3130.8,1,10,2.0
+1246,2026-10-31,South,Pen Set,Stationery,142.9,3,0,2.0
+1247,2026-07-30,South,Jacket,Clothing,3212.69,2,0,4.0
+1248,2026-03-06,West,T-Shirt,Clothing,542.49,3,20,4.0
+1249,2026-02-26,West,T-Shirt,Clothing,563.49,4,20,4.0
+1250,2026-06-04,South,T-Shirt,Clothing,636.02,3,20,4.0
+1251,2026-07-04,West,Jacket,Clothing,2904.15,3,0,1.0
+1252,2026-07-21,,Pen Set,Stationery,139.49,1,0,3.0
+1253,2026-03-30,North,T-Shirt,Clothing,562.41,4,10,5.0
+1254,2026-07-02,South,Office Chair,Furniture,7043.06,3,10,5.0
+1255,2026-04-18,North,Office Chair,Furniture,7484.65,1,0,4.0
+1256,2026-09-08,West,Notebook Pack,Stationery,228.53,2,10,2.0
+1257,2026-10-18,North,Notebook Pack,Stationery,226.52,4,0,5.0
+1258,2026-08-27,South,Headphones,Electronics,2482.58,5,5,5.0
+1259,2026-01-01,South,Headphones,Electronics,2728.09,3,0,4.0
+1260,2026-12-29,North,Jeans,Clothing,1433.7,5,0,3.0
+1261,2026-01-09,North,Smartphone,Electronics,19653.01,1,0,2.0
+1262,2026-12-31,East,Notebook Pack,Stationery,269.38,2,15,4.0
+1263,2026-01-12,North,Bookshelf,Furniture,4783.14,5,10,5.0
+1264,2026-10-31,South,Smartphone,Electronics,19141.01,1,20,4.0
+1265,2026-02-08,,Pen Set,Stationery,155.58,4,5,3.0
+1266,2026-11-24,North,Smartphone,Electronics,18042.56,2,5,4.0
+1267,2026-09-07,North,Study Table,Furniture,8861.25,2,0,5.0
+1268,2026-11-08,East,Smartphone,Electronics,19135.81,3,10,4.0
+1269,2026-02-13,West,Headphones,Electronics,2646.54,2,0,5.0
+1270,2026-12-23,North,Laptop,Electronics,57826.3,5,10,4.0
+1271,2026-04-27,West,Headphones,Electronics,2749.13,5,15,4.0
+1272,2026-04-27,East,Smartphone,Electronics,17922.64,3,15,4.0
+1273,2026-04-19,East,Headphones,Electronics,2653.46,3,0,4.0
+1274,2026-06-18,East,Jeans,Clothing,1608.74,1,5,5.0
+1275,2026-03-06,East,Notebook Pack,Stationery,235.58,2,0,4.0
+1276,2026-06-05,West,T-Shirt,Clothing,545.05,1,0,4.0
+1277,2026-03-18,South,Bookshelf,Furniture,4904.75,5,10,4.0
+1278,2026-01-19,South,Jeans,Clothing,1607.02,2,5,4.0
+1279,2026-05-15,South,Pen Set,Stationery,143.67,2,10,4.0
+1280,2026-09-03,North,Notebook Pack,Stationery,260.0,5,0,5.0
+1281,2026-10-06,East,Headphones,Electronics,2253.67,4,20,4.0
+1282,2026-05-09,North,Smartphone,Electronics,17479.31,4,20,4.0
+1283,2026-04-29,North,Office Chair,Furniture,7161.72,1,5,4.0
+1284,2026-10-15,North,Office Chair,Furniture,6481.66,3,15,2.0
+1285,2026-09-06,North,Jeans,Clothing,1618.98,3,0,4.0
+1286,2026-10-31,East,T-Shirt,Clothing,558.75,2,10,4.0
+1287,2026-11-27,East,Headphones,Electronics,2704.9,4,15,4.0
+1288,2026-10-27,South,T-Shirt,Clothing,565.97,5,15,5.0
+1289,2026-12-08,North,Jeans,Clothing,1648.28,2,15,5.0
+1290,2026-10-18,South,Headphones,Electronics,2552.37,2,5,5.0
+1291,2026-05-25,South,Notebook Pack,Stationery,229.22,2,15,4.0
+1292,2026-04-28,East,Headphones,Electronics,2282.64,5,10,4.0
+1293,2026-03-27,South,Pen Set,Stationery,137.25,1,0,5.0
+1294,2026-10-01,South,Headphones,Electronics,2544.95,5,0,4.0
+1295,2026-09-18,South,Notebook Pack,Stationery,265.48,4,10,4.0
+1296,2026-10-20,West,Pen Set,Stationery,147.09,3,10,4.0
+1297,2026-03-03,East,Pen Set,Stationery,148.35,3,5,5.0
+1298,2026-06-29,South,Notebook Pack,Stationery,254.46,5,15,3.0
+1299,2026-03-23,South,Notebook Pack,Stationery,251.65,4,10,4.0
+1300,2026-11-22,North,Jacket,Clothing,3112.84,2,0,3.0
+1301,2026-04-08,West,Notebook Pack,Stationery,248.59,1,5,4.0
+1302,2026-02-22,South,Headphones,Electronics,2606.93,4,10,4.0
+1303,2026-07-28,North,Jeans,Clothing,1649.19,1,10,4.0
+1304,2026-11-17,West,Jeans,Clothing,1455.09,1,5,
+1305,2026-12-01,,Notebook Pack,Stationery,225.61,5,5,5.0
+1306,2026-02-05,North,T-Shirt,Clothing,555.08,3,10,5.0
+1307,2026-10-25,North,T-Shirt,Clothing,606.42,4,10,4.0
+1308,2026-02-26,North,Jacket,Clothing,2906.55,2,15,5.0
+1309,2026-04-23,East,Study Table,Furniture,9791.97,1,0,4.0
+1310,2026-10-28,North,Headphones,Electronics,2563.72,1,10,5.0
+1311,2026-04-13,West,T-Shirt,Clothing,602.44,2,5,3.0
+1312,2026-01-25,West,T-Shirt,Clothing,635.76,1,0,3.0
+1313,2026-07-06,South,Office Chair,Furniture,6662.03,3,10,4.0
+1314,2026-01-20,East,T-Shirt,Clothing,638.37,2,10,2.0
+1315,2026-03-24,North,T-Shirt,Clothing,540.37,3,5,4.0
+1316,2026-01-01,North,Bookshelf,Furniture,5119.68,3,10,3.0
+1317,2026-02-01,East,T-Shirt,Clothing,652.17,2,0,4.0
+1318,2026-06-09,North,Notebook Pack,Stationery,264.39,3,0,3.0
+1319,2026-11-07,North,Study Table,Furniture,9636.54,1,0,3.0
+1320,2026-10-10,South,Pen Set,Stationery,146.91,2,5,5.0
+1321,2026-02-06,North,Pen Set,Stationery,159.73,5,10,4.0
+1322,2026-01-13,South,Jeans,Clothing,1515.25,5,15,5.0
+1323,2026-05-04,East,Bookshelf,Furniture,5118.54,3,10,4.0
+1324,2026-08-27,West,Jeans,Clothing,1367.67,5,0,1.0
+1325,2026-09-30,East,Notebook Pack,Stationery,235.08,3,0,4.0
+1326,2026-10-25,West,Jacket,Clothing,3030.58,1,0,4.0
+1327,2026-05-05,South,Notebook Pack,Stationery,227.94,5,10,1.0
+1328,2026-03-03,West,Jeans,Clothing,1572.43,3,0,5.0
+1329,2026-01-10,South,Jacket,Clothing,3204.03,4,5,4.0
+1330,2026-02-23,North,Study Table,Furniture,9756.65,4,10,5.0
+1331,2026-01-24,West,Notebook Pack,Stationery,230.09,2,10,4.0
+1332,2026-11-11,North,Smartphone,Electronics,19582.99,4,0,4.0
+1333,2026-04-08,North,Notebook Pack,Stationery,228.38,3,0,3.0
+1334,2026-10-28,North,Pen Set,Stationery,149.22,2,10,5.0
+1335,2026-07-21,South,Headphones,Electronics,2670.13,2,5,4.0
+1336,2026-10-05,South,Jacket,Clothing,2742.19,4,0,3.0
+1337,2026-11-15,South,Headphones,Electronics,2259.12,2,15,2.0
+1338,2026-10-27,West,Notebook Pack,Stationery,226.25,1,5,4.0
+1339,2026-01-16,North,Headphones,Electronics,2505.64,5,5,5.0
+1340,2026-02-03,South,Pen Set,Stationery,159.35,2,0,5.0
+1341,2026-10-19,South,Headphones,Electronics,2313.71,4,0,5.0
+1342,2026-05-24,West,Pen Set,Stationery,138.74,4,0,5.0
+1343,2026-07-19,North,Notebook Pack,Stationery,253.43,5,0,5.0
+1344,2026-09-27,North,Jeans,Clothing,1420.29,4,5,4.0
+1345,2026-08-03,South,Notebook Pack,Stationery,261.51,4,5,4.0
+1346,2026-04-04,East,Notebook Pack,Stationery,272.48,5,15,2.0
+1347,2026-04-30,West,Pen Set,Stationery,157.98,5,20,3.0
+1348,2026-10-02,East,Office Chair,Furniture,7528.05,1,0,4.0
+1349,2026-03-15,East,Jeans,Clothing,1505.88,4,0,3.0
+1350,2026-07-04,South,Headphones,Electronics,2666.16,1,10,5.0
+1351,2026-07-16,North,Jacket,Clothing,2809.74,5,20,5.0
+1352,2026-10-01,North,Smartphone,Electronics,16446.05,1,15,4.0
+1353,2026-09-18,North,Jeans,Clothing,1546.79,2,0,
+1354,2026-06-19,South,Jeans,Clothing,1365.59,1,0,4.0
+1355,2026-04-23,South,T-Shirt,Clothing,647.1,4,0,
+1356,2026-05-15,South,Jeans,Clothing,1557.47,1,15,4.0
+1357,2026-05-31,South,Notebook Pack,Stationery,272.61,1,5,3.0
+1358,2026-03-22,South,Notebook Pack,Stationery,240.69,3,5,4.0
+1359,2026-08-17,East,Jeans,Clothing,1495.85,5,5,3.0
+1360,2026-03-18,East,Jeans,Clothing,1572.51,3,0,2.0
+1361,2026-08-25,South,Pen Set,Stationery,142.28,3,10,3.0
+1362,2026-10-02,South,Headphones,Electronics,2520.92,4,0,
+1363,2026-12-18,East,Headphones,Electronics,2579.73,3,10,2.0
+1364,2026-02-13,East,Headphones,Electronics,2739.4,2,10,4.0
+1365,2026-10-05,South,Jacket,Clothing,3146.82,3,10,4.0
+1366,2026-02-01,South,T-Shirt,Clothing,554.18,1,0,4.0
+1367,2026-05-04,East,Notebook Pack,Stationery,248.77,2,15,4.0
+1368,2026-03-06,East,Jacket,Clothing,3053.26,4,10,2.0
+1369,2026-03-01,North,Bookshelf,Furniture,4646.62,2,0,4.0
+1370,2026-03-06,South,Pen Set,Stationery,147.96,1,0,4.0
+1371,2026-01-17,West,Notebook Pack,Stationery,239.2,1,10,4.0
+1372,2026-10-28,North,Study Table,Furniture,8313.89,5,0,4.0
+1373,2026-01-23,West,T-Shirt,Clothing,601.45,2,0,4.0
+1374,2026-05-26,North,Bookshelf,Furniture,4665.63,1,0,4.0
+1375,2026-09-13,South,Smartphone,Electronics,18325.93,4,0,3.0
+1376,2026-12-28,South,Smartphone,Electronics,16810.91,3,5,4.0
+1377,2026-11-08,North,Pen Set,Stationery,156.71,3,10,1.0
+1378,2026-02-20,West,T-Shirt,Clothing,563.43,5,0,4.0
+1379,2026-12-27,South,T-Shirt,Clothing,647.55,2,10,4.0
+1380,2026-08-27,,Notebook Pack,Stationery,226.31,3,0,2.0
+1381,2026-03-07,North,Jeans,Clothing,1506.6,4,0,2.0
+1382,2026-06-13,West,Pen Set,Stationery,144.6,4,0,4.0
+1383,2026-12-02,West,Notebook Pack,Stationery,236.25,2,10,4.0
+1384,2026-05-24,South,T-Shirt,Clothing,596.59,4,20,5.0
+1385,2026-03-09,North,T-Shirt,Clothing,641.04,4,5,5.0
+1386,2026-11-16,East,Pen Set,Stationery,162.46,1,0,5.0
+1387,2026-12-14,South,Notebook Pack,Stationery,240.16,1,0,4.0
+1388,2026-12-23,West,Pen Set,Stationery,139.63,4,0,3.0
+1389,2026-12-15,South,Headphones,Electronics,2610.07,1,15,4.0
+1390,2026-11-15,North,Notebook Pack,Stationery,254.1,5,0,4.0
+1391,2026-06-15,North,Jacket,Clothing,2820.61,1,20,4.0
+1392,2026-03-12,East,Headphones,Electronics,2630.15,5,5,4.0
+1393,2026-08-14,West,Jeans,Clothing,1505.68,4,5,2.0
+1394,2026-11-19,North,Notebook Pack,Stationery,257.67,3,15,3.0
+1395,2026-06-22,East,Laptop,Electronics,53452.73,2,0,3.0
+1396,2026-08-28,West,T-Shirt,Clothing,592.69,2,10,3.0
+1397,2026-12-12,North,Notebook Pack,Stationery,234.02,4,0,5.0
+1398,2026-04-16,North,Study Table,Furniture,9461.73,4,15,1.0
+1399,2026-11-27,East,T-Shirt,Clothing,558.84,2,5,4.0
+1400,2026-11-23,East,T-Shirt,Clothing,633.4,3,0,5.0
+1401,2026-01-03,North,Bookshelf,Furniture,5298.01,5,15,4.0
+1402,2026-11-12,West,Pen Set,Stationery,157.4,2,0,4.0
+1403,2026-09-30,South,Notebook Pack,Stationery,225.97,4,0,4.0
+1404,2026-07-21,West,Headphones,Electronics,2386.57,1,10,3.0
+1405,2026-05-21,West,Pen Set,Stationery,149.05,5,5,4.0
+1406,2026-10-30,West,Pen Set,Stationery,152.87,1,15,5.0
+1407,2026-05-16,South,Study Table,Furniture,9754.6,2,10,5.0
+1408,2026-11-19,North,Notebook Pack,Stationery,243.78,3,10,5.0
+1409,2026-06-19,South,Headphones,Electronics,2687.51,2,0,5.0
+1410,2026-01-10,North,Pen Set,Stationery,139.9,1,0,4.0
+1411,2026-10-02,East,Jacket,Clothing,2922.77,4,20,5.0
+1412,2026-01-19,North,Jacket,Clothing,2731.37,1,0,4.0
+1413,2026-12-06,South,Headphones,Electronics,2621.24,5,5,4.0
+1414,2026-08-08,North,Pen Set,Stationery,139.52,1,0,5.0
+1415,2026-05-16,North,Laptop,Electronics,52327.22,2,0,5.0
+1416,2026-06-27,North,Office Chair,Furniture,7385.33,5,5,5.0
+1417,2026-08-15,East,Smartphone,Electronics,18124.98,1,10,4.0
+1418,2026-04-05,West,Notebook Pack,Stationery,225.7,1,10,4.0
+1419,2026-04-16,North,Smartphone,Electronics,16208.05,4,15,3.0
+1420,2026-06-02,West,Pen Set,Stationery,150.32,1,0,4.0
+1421,2026-04-05,West,Jacket,Clothing,2882.97,5,5,5.0
+1422,2026-10-04,South,Laptop,Electronics,51483.43,3,0,5.0
+1423,2026-02-07,East,Laptop,Electronics,56249.53,5,10,4.0
+1424,2026-10-29,South,Headphones,Electronics,2364.22,2,0,4.0
+1425,2026-05-08,North,Jacket,Clothing,3055.32,1,5,4.0
+1426,2026-10-16,South,Notebook Pack,Stationery,243.96,5,0,3.0
+1427,2026-02-27,North,Office Chair,Furniture,6561.44,4,15,3.0
+1428,2026-05-21,West,Notebook Pack,Stationery,231.91,5,15,5.0
+1429,2026-10-02,West,Headphones,Electronics,2368.43,2,15,3.0
+1430,2026-04-09,West,Notebook Pack,Stationery,226.49,3,0,
+1431,2026-02-18,South,Pen Set,Stationery,144.24,3,20,3.0
+1432,2026-07-10,South,Notebook Pack,Stationery,270.1,3,0,5.0
+1433,2026-03-01,West,Notebook Pack,Stationery,266.57,2,0,4.0
+1434,2026-04-25,North,Notebook Pack,Stationery,243.6,2,0,4.0
+1435,2026-06-14,North,Headphones,Electronics,2537.92,4,0,4.0
+1436,2026-11-30,South,Smartphone,Electronics,18242.5,1,5,5.0
+1437,2026-08-22,South,Headphones,Electronics,2664.37,2,0,5.0
+1438,2026-09-04,South,Jeans,Clothing,1420.89,2,0,4.0
+1439,2026-11-05,North,Notebook Pack,Stationery,239.82,1,10,2.0
+1440,2026-11-03,East,Jacket,Clothing,2881.07,1,15,3.0
+1441,2026-05-13,North,Notebook Pack,Stationery,227.04,3,10,5.0
+1442,2026-01-01,North,Smartphone,Electronics,17332.88,1,5,4.0
+1443,2026-01-04,North,Notebook Pack,Stationery,268.9,2,0,4.0
+1444,2026-03-19,South,Smartphone,Electronics,19483.16,3,15,4.0
+1445,2026-08-07,West,Study Table,Furniture,8297.34,5,0,4.0
+1446,2026-11-23,South,Notebook Pack,Stationery,247.9,1,0,5.0
+1447,2026-10-10,East,Pen Set,Stationery,146.44,3,0,5.0
+1448,2026-08-24,East,Jacket,Clothing,2993.62,1,10,5.0
+1449,2026-10-27,South,Headphones,Electronics,2527.36,3,0,5.0
+1450,2026-03-04,West,Jacket,Clothing,2712.16,3,10,5.0
+1451,2026-11-03,East,Headphones,Electronics,2671.12,4,0,4.0
+1452,2026-11-15,South,Pen Set,Stationery,164.21,3,5,5.0
+1453,2026-02-04,North,Notebook Pack,Stationery,257.67,5,5,2.0
+1454,2026-06-21,North,Smartphone,Electronics,18577.63,1,0,4.0
+1455,2026-10-30,West,Headphones,Electronics,2513.99,1,5,5.0
+1456,2026-06-23,,Smartphone,Electronics,17403.38,1,10,4.0
+1457,2026-11-03,West,Pen Set,Stationery,139.47,2,5,3.0
+1458,2026-10-25,West,T-Shirt,Clothing,610.09,1,0,4.0
+1459,2026-06-23,North,Notebook Pack,Stationery,227.25,1,10,4.0
+1460,2026-01-22,West,Jacket,Clothing,3194.7,2,0,5.0
+1461,2026-05-05,South,Jeans,Clothing,1476.27,5,0,4.0
+1462,2026-03-20,West,Smartphone,Electronics,17693.12,5,0,3.0
+1463,2026-06-23,North,Pen Set,Stationery,144.82,1,5,4.0
+1464,2026-08-02,North,Bookshelf,Furniture,5469.35,5,0,4.0
+1465,2026-06-19,East,Jeans,Clothing,1402.48,2,10,
+1466,2026-11-03,West,Notebook Pack,Stationery,232.57,3,0,4.0
+1467,2026-04-20,East,Jacket,Clothing,2799.32,2,10,4.0
+1468,2026-09-06,South,Pen Set,Stationery,154.76,3,0,3.0
+1469,2026-01-10,South,Smartphone,Electronics,19770.82,4,10,4.0
+1470,2026-03-20,West,Jeans,Clothing,1420.64,4,10,4.0
+1471,2026-11-22,South,T-Shirt,Clothing,648.67,3,0,5.0
+1472,2026-02-06,,T-Shirt,Clothing,573.43,4,0,4.0
+1473,2026-06-01,South,Headphones,Electronics,2573.95,4,5,
+1474,2026-03-17,South,Headphones,Electronics,2270.25,1,20,5.0
+1475,2026-02-08,South,Study Table,Furniture,8992.18,2,20,4.0
+1476,2026-06-04,,Bookshelf,Furniture,5154.57,1,0,1.0
+1477,2026-07-10,West,T-Shirt,Clothing,604.36,4,10,5.0
+1478,2026-03-06,West,Jacket,Clothing,2842.7,3,0,3.0
+1479,2026-01-29,West,Jacket,Clothing,3197.1,4,0,5.0
+1480,2026-02-19,South,T-Shirt,Clothing,656.42,3,10,5.0
+1481,2026-08-26,South,T-Shirt,Clothing,595.1,2,5,5.0
+1482,2026-11-11,East,Office Chair,Furniture,7190.29,1,5,5.0
+1483,2026-03-07,West,Jeans,Clothing,1587.12,5,15,
+1484,2026-04-27,South,Bookshelf,Furniture,4741.49,2,0,5.0
+1485,2026-05-06,East,Laptop,Electronics,59008.95,1,10,3.0
+1486,2026-05-12,East,T-Shirt,Clothing,573.62,2,0,4.0
+1487,2026-03-31,East,T-Shirt,Clothing,633.1,5,0,4.0
+1488,2026-01-21,East,Office Chair,Furniture,6456.94,2,0,2.0
+1489,2026-07-11,North,Jeans,Clothing,1436.52,5,20,1.0
+1490,2026-05-11,South,Jeans,Clothing,1510.09,3,5,2.0
+1491,2026-10-29,East,Notebook Pack,Stationery,251.25,5,0,3.0
+1492,2026-04-07,North,Jacket,Clothing,3210.26,4,10,3.0
+1493,2026-12-06,West,Jacket,Clothing,3297.68,1,20,5.0
+1494,2026-10-13,East,Bookshelf,Furniture,4607.21,3,15,4.0
+1495,2026-06-02,North,Notebook Pack,Stationery,238.57,3,5,5.0
+1496,2026-03-16,West,Jeans,Clothing,1457.28,2,0,5.0
+1497,2026-10-20,East,T-Shirt,Clothing,597.47,3,5,5.0
+1498,2026-11-21,East,Jacket,Clothing,2996.35,1,15,4.0
+1499,2026-01-12,South,T-Shirt,Clothing,642.74,4,15,5.0
+1500,2026-12-06,West,Jeans,Clothing,1581.17,5,15,5.0
+1501,2026-09-13,South,Notebook Pack,Stationery,225.94,1,5,5.0
+1502,2026-02-06,South,Pen Set,Stationery,148.65,3,0,5.0
+1503,2026-10-02,North,Pen Set,Stationery,153.54,4,5,4.0
+1504,2026-02-09,East,Jeans,Clothing,1488.12,1,0,4.0
+1505,2026-11-02,East,Jeans,Clothing,1389.19,2,0,5.0
+1506,2026-02-12,South,Notebook Pack,Stationery,244.87,2,5,4.0
+1507,2026-06-17,South,Bookshelf,Furniture,4911.66,1,10,5.0
+1508,2026-08-15,West,Notebook Pack,Stationery,234.39,5,15,2.0
+1509,2026-05-29,East,Jeans,Clothing,1576.89,3,10,
+1510,2026-02-14,North,Headphones,Electronics,2410.7,4,15,4.0
+1511,2026-10-25,West,Headphones,Electronics,2544.49,3,10,2.0
+1512,2026-11-08,East,Notebook Pack,Stationery,250.79,5,10,5.0
+1513,2026-12-18,West,Headphones,Electronics,2688.71,5,0,1.0
+1514,2026-10-03,West,Study Table,Furniture,8319.63,4,10,5.0
+1515,2026-02-07,West,Bookshelf,Furniture,4614.26,2,0,3.0
+1516,2026-10-27,East,Smartphone,Electronics,17281.15,3,0,5.0
+1517,2026-09-10,East,Bookshelf,Furniture,4931.21,5,0,
+1518,2026-11-11,North,Notebook Pack,Stationery,239.93,3,15,1.0
+1519,2026-02-22,South,Laptop,Electronics,57895.06,3,10,1.0
+1520,2026-12-30,East,Notebook Pack,Stationery,237.26,1,20,4.0
+1521,2026-06-11,South,Notebook Pack,Stationery,229.24,5,20,5.0
+1522,2026-11-09,West,T-Shirt,Clothing,589.66,4,15,5.0
+1523,2026-11-15,North,Smartphone,Electronics,18984.17,2,0,4.0
+1524,2026-05-27,South,Jacket,Clothing,3210.34,3,15,4.0
+1525,2026-01-23,South,Headphones,Electronics,2616.67,3,15,2.0
+1526,2026-04-29,South,T-Shirt,Clothing,606.95,1,15,4.0
+1527,2026-06-20,North,Pen Set,Stationery,156.73,5,0,4.0
+1528,2026-12-13,North,Pen Set,Stationery,155.44,5,0,3.0
+1529,2026-02-01,West,Notebook Pack,Stationery,236.72,5,20,4.0
+1530,2026-07-30,South,Bookshelf,Furniture,5050.76,2,0,5.0
+1531,2026-11-06,North,Notebook Pack,Stationery,263.53,2,0,1.0
+1532,2026-10-22,,Notebook Pack,Stationery,240.86,1,5,3.0
+1533,2026-12-04,South,T-Shirt,Clothing,618.48,4,0,3.0
+1534,2026-03-04,North,Jacket,Clothing,2988.89,2,0,3.0
+1535,2026-10-06,East,Laptop,Electronics,55034.75,5,20,3.0
+1536,2026-12-24,West,Smartphone,Electronics,16524.2,5,15,4.0
+1537,2026-04-30,North,Jeans,Clothing,1549.87,1,15,
+1538,2026-11-21,East,Smartphone,Electronics,19316.47,5,0,5.0
+1539,2026-07-13,North,Smartphone,Electronics,16709.15,1,0,5.0
+1540,2026-06-30,South,Notebook Pack,Stationery,243.31,3,5,5.0
+1541,2026-04-16,West,Pen Set,Stationery,136.46,3,5,4.0
+1542,2026-12-21,South,Jeans,Clothing,1358.89,5,0,3.0
+1543,2026-12-16,West,Notebook Pack,Stationery,274.48,4,10,2.0
+1544,2026-05-19,North,Pen Set,Stationery,149.8,5,20,3.0
+1545,2026-10-21,South,Smartphone,Electronics,17479.87,3,5,5.0
+1546,2026-11-24,South,T-Shirt,Clothing,572.99,5,0,5.0
+1547,2026-10-18,South,T-Shirt,Clothing,657.6,5,0,4.0
+1548,2026-08-02,West,Headphones,Electronics,2376.13,5,0,4.0
+1549,2026-06-21,,Notebook Pack,Stationery,261.29,3,0,
+1550,2026-02-16,West,T-Shirt,Clothing,574.05,2,5,3.0
+1551,2026-08-27,West,T-Shirt,Clothing,548.46,5,5,5.0
+1552,2026-10-22,South,Smartphone,Electronics,18659.8,4,5,3.0
+1553,2026-03-21,South,Smartphone,Electronics,16205.87,5,15,
+1554,2026-03-12,South,Pen Set,Stationery,155.27,3,0,4.0
+1555,2026-12-25,North,Headphones,Electronics,2375.19,5,0,3.0
+1556,2026-02-07,West,Office Chair,Furniture,7344.55,4,0,4.0
+1557,2026-10-19,South,Study Table,Furniture,9485.55,4,0,5.0
+1558,2026-11-13,West,Jeans,Clothing,1567.23,1,5,3.0
+1559,2026-01-12,East,Jeans,Clothing,1357.35,3,15,4.0
+1560,2026-10-09,South,Jeans,Clothing,1561.12,4,15,4.0
+1561,2026-07-30,East,Headphones,Electronics,2745.07,4,10,3.0
+1562,2026-05-11,South,Office Chair,Furniture,6639.68,5,5,1.0
+1563,2026-09-01,West,Notebook Pack,Stationery,238.71,2,0,3.0
+1564,2026-10-07,North,Jacket,Clothing,3188.12,2,5,2.0
+1565,2026-06-10,West,Jacket,Clothing,2796.24,5,0,4.0
+1566,2026-06-07,West,Jacket,Clothing,3096.35,5,15,5.0
+1567,2026-10-20,West,Notebook Pack,Stationery,262.75,1,5,5.0
+1568,2026-08-20,South,Headphones,Electronics,2268.58,2,0,5.0
+1569,2026-05-19,West,T-Shirt,Clothing,606.45,5,0,4.0
+1570,2026-12-05,South,Jeans,Clothing,1522.76,1,0,5.0
+1571,2026-10-20,East,Bookshelf,Furniture,4803.44,4,15,4.0
+1572,2026-12-07,North,Notebook Pack,Stationery,268.82,1,0,
+1573,2026-09-24,South,Jeans,Clothing,1398.82,1,0,3.0
+1574,2026-05-23,South,Notebook Pack,Stationery,243.21,4,0,4.0
+1575,2026-10-10,South,Notebook Pack,Stationery,267.43,4,15,5.0
+1576,2026-05-01,South,Jeans,Clothing,1407.19,3,5,4.0
+1577,2026-04-09,West,Pen Set,Stationery,159.64,5,10,3.0
+1578,2026-06-14,North,Jeans,Clothing,1373.72,2,0,5.0
+1579,2026-12-20,East,Notebook Pack,Stationery,249.46,3,0,2.0
+1580,2026-10-24,North,T-Shirt,Clothing,549.04,4,15,5.0
+1581,2026-05-21,East,Jeans,Clothing,1553.37,4,0,5.0
+1582,2026-06-18,West,Jeans,Clothing,1587.18,2,0,5.0
+1583,2026-04-17,South,Headphones,Electronics,2674.93,4,5,5.0
+1584,2026-08-29,East,T-Shirt,Clothing,657.75,3,0,3.0
+1585,2026-05-08,West,Pen Set,Stationery,155.16,3,0,4.0
+1586,2026-07-22,West,Jacket,Clothing,3161.44,5,15,5.0
+1587,2026-05-15,South,Smartphone,Electronics,18020.73,2,5,5.0
+1588,2026-04-28,South,Bookshelf,Furniture,5412.74,4,0,3.0
+1589,2026-12-21,East,Smartphone,Electronics,18517.53,5,0,3.0
+1590,2026-05-07,North,Laptop,Electronics,59219.07,4,10,4.0
+1591,2026-01-26,West,Pen Set,Stationery,142.06,5,0,4.0
+1592,2026-05-19,South,T-Shirt,Clothing,599.61,3,0,4.0
+1593,2026-07-14,West,Bookshelf,Furniture,5229.82,2,10,
+1594,2026-02-04,North,Jeans,Clothing,1410.82,5,10,5.0
+1595,2026-04-22,North,Laptop,Electronics,51824.74,4,20,4.0
+1596,2026-03-02,West,Study Table,Furniture,9860.48,2,0,3.0
+1597,2026-11-02,West,Notebook Pack,Stationery,246.73,2,0,4.0
+1598,2026-09-21,West,Jacket,Clothing,2809.09,2,5,4.0
+1599,2026-12-20,West,Pen Set,Stationery,144.94,5,10,3.0
+1600,2026-05-23,South,Jacket,Clothing,2938.43,1,0,1.0
+1601,2026-11-12,North,T-Shirt,Clothing,614.77,4,5,4.0
+1602,2026-03-20,North,Notebook Pack,Stationery,271.15,3,0,3.0
+1603,2026-10-12,South,Pen Set,Stationery,164.6,1,15,4.0
+1604,2026-07-25,North,Notebook Pack,Stationery,257.58,4,15,2.0
+1605,2026-10-04,West,Pen Set,Stationery,156.0,4,5,3.0
+1606,2026-10-03,North,Notebook Pack,Stationery,241.09,4,20,2.0
+1607,2026-07-14,North,Pen Set,Stationery,160.71,3,20,4.0
+1608,2026-04-04,North,Headphones,Electronics,2358.9,2,0,
+1609,2026-07-12,North,Notebook Pack,Stationery,230.32,1,0,4.0
+1610,2026-10-29,North,T-Shirt,Clothing,656.79,1,10,3.0
+1611,2026-12-21,East,Jeans,Clothing,1609.24,2,0,5.0
+1612,2026-12-05,South,Jacket,Clothing,2882.19,4,0,4.0
+1613,2026-03-08,East,Pen Set,Stationery,155.26,1,0,4.0
+1614,2026-08-07,West,Pen Set,Stationery,149.01,5,20,4.0
+1615,2026-11-04,East,Study Table,Furniture,8681.63,3,5,5.0
+1616,2026-09-02,East,Notebook Pack,Stationery,239.34,2,10,5.0
+1617,2026-12-29,South,Notebook Pack,Stationery,231.8,5,0,
+1618,2026-10-12,North,T-Shirt,Clothing,605.92,1,0,4.0
+1619,2026-11-25,South,Headphones,Electronics,2473.3,5,15,3.0
+1620,2026-12-12,West,Headphones,Electronics,2506.09,2,0,4.0
+1621,2026-11-06,East,Notebook Pack,Stationery,235.77,2,0,4.0
+1622,2026-10-03,North,Jeans,Clothing,1631.58,3,0,
+1623,2026-02-07,South,Pen Set,Stationery,154.16,5,10,5.0
+1624,2026-12-04,West,T-Shirt,Clothing,647.95,2,0,5.0
+1625,2026-12-03,East,Pen Set,Stationery,138.28,5,0,3.0
+1626,2026-07-31,South,T-Shirt,Clothing,614.74,2,0,5.0
+1627,2026-12-24,West,Notebook Pack,Stationery,267.47,2,0,3.0
+1628,2026-01-02,East,Headphones,Electronics,2415.46,4,0,4.0
+1629,2026-10-28,East,Jeans,Clothing,1408.54,4,5,5.0
+1630,2026-10-02,North,Notebook Pack,Stationery,238.25,2,0,3.0
+1631,2026-12-08,North,Pen Set,Stationery,143.19,1,0,4.0
+1632,2026-09-06,West,Notebook Pack,Stationery,247.36,2,10,4.0
+1633,2026-11-30,East,Laptop,Electronics,53085.6,3,10,3.0
+1634,2026-07-25,South,T-Shirt,Clothing,572.55,1,0,4.0
+1635,2026-01-31,East,Headphones,Electronics,2574.26,1,0,3.0
+1636,2026-01-10,North,Headphones,Electronics,2276.52,5,0,4.0
+1637,2026-05-03,West,Jacket,Clothing,2904.22,1,20,3.0
+1638,2026-09-29,North,Notebook Pack,Stationery,259.49,3,0,3.0
+1639,2026-02-25,West,Notebook Pack,Stationery,233.79,4,0,5.0
+1640,2026-11-08,South,Pen Set,Stationery,141.63,2,5,3.0
+1641,2026-03-29,North,Notebook Pack,Stationery,235.03,3,0,4.0
+1642,2026-07-01,North,Notebook Pack,Stationery,225.05,1,0,5.0
+1643,2026-03-16,West,Headphones,Electronics,2486.88,4,0,5.0
+1644,2026-06-20,,Office Chair,Furniture,6354.54,4,10,2.0
+1645,2026-06-15,North,Jacket,Clothing,2863.76,5,10,5.0
+1646,2026-01-02,East,Notebook Pack,Stationery,274.74,5,10,5.0
+1647,2026-11-23,South,Laptop,Electronics,59602.36,2,10,4.0
+1648,2026-10-15,South,Jeans,Clothing,1414.52,1,0,5.0
+1649,2026-12-08,North,Jacket,Clothing,2886.0,2,15,5.0
+1650,2026-11-29,West,Laptop,Electronics,54600.75,1,10,4.0
+1651,2026-11-18,North,T-Shirt,Clothing,641.33,3,15,4.0
+1652,2026-11-15,North,Pen Set,Stationery,159.08,1,10,5.0
+1653,2026-12-27,South,Jacket,Clothing,2775.74,5,0,5.0
+1654,2026-05-17,North,Office Chair,Furniture,6474.23,4,0,4.0
+1655,2026-11-07,South,Notebook Pack,Stationery,245.84,2,5,5.0
+1656,2026-07-26,North,T-Shirt,Clothing,644.41,5,0,5.0
+1657,2026-11-20,North,Notebook Pack,Stationery,269.1,4,5,5.0
+1658,2026-04-09,South,Study Table,Furniture,8293.26,3,0,5.0
+1659,2026-09-03,West,Jeans,Clothing,1522.29,1,0,
+1660,2026-11-14,North,T-Shirt,Clothing,558.68,2,20,3.0
+1661,2026-06-08,North,Study Table,Furniture,9335.03,3,10,4.0
+1662,2026-10-10,West,Pen Set,Stationery,162.49,4,5,4.0
+1663,2026-02-24,West,Smartphone,Electronics,17837.17,2,0,
+1664,2026-07-01,East,Headphones,Electronics,2291.54,4,5,5.0
+1665,2026-03-20,North,T-Shirt,Clothing,609.51,2,15,5.0
+1666,2026-07-15,South,Notebook Pack,Stationery,245.43,2,10,4.0
+1667,2026-03-29,North,Notebook Pack,Stationery,265.54,3,10,5.0
+1668,2026-12-19,North,Pen Set,Stationery,145.21,1,5,3.0
+1669,2026-01-28,South,Study Table,Furniture,9674.81,3,0,4.0
+1670,2026-12-18,South,T-Shirt,Clothing,572.84,2,10,
+1671,2026-10-17,South,Headphones,Electronics,2328.76,2,20,4.0
+1672,2026-11-09,East,Jeans,Clothing,1441.94,4,5,4.0
+1673,2026-11-07,North,Pen Set,Stationery,136.05,2,0,5.0
+1674,2026-03-10,South,Notebook Pack,Stationery,239.06,4,5,4.0
+1675,2026-12-06,West,Jeans,Clothing,1548.04,4,5,4.0
+1676,2026-08-05,West,T-Shirt,Clothing,557.07,4,20,1.0
+1677,2026-12-18,South,Pen Set,Stationery,138.34,2,10,2.0
+1678,2026-11-17,South,Jeans,Clothing,1389.72,5,0,5.0
+1679,2026-07-31,North,Headphones,Electronics,2288.78,2,0,5.0
+1680,2026-05-17,North,T-Shirt,Clothing,644.96,2,5,4.0
+1681,2026-02-12,East,Headphones,Electronics,2722.06,5,0,3.0
+1682,2026-02-06,North,Smartphone,Electronics,16367.62,2,5,4.0
+1683,2026-05-23,South,Laptop,Electronics,57860.79,4,15,4.0
+1684,2026-10-24,South,T-Shirt,Clothing,628.46,1,10,4.0
+1685,2026-07-04,North,Jacket,Clothing,3298.15,4,0,2.0
+1686,2026-06-25,North,T-Shirt,Clothing,581.74,5,10,4.0
+1687,2026-03-31,South,T-Shirt,Clothing,574.26,4,10,3.0
+1688,2026-07-26,West,Pen Set,Stationery,148.59,3,0,4.0
+1689,2026-08-21,East,Notebook Pack,Stationery,267.83,5,10,3.0
+1690,2026-12-25,South,Jeans,Clothing,1568.58,2,10,
+1691,2026-10-23,North,Study Table,Furniture,8948.92,2,15,4.0
+1692,2026-08-10,East,Pen Set,Stationery,142.34,1,0,3.0
+1693,2026-11-29,North,Office Chair,Furniture,7317.82,4,0,4.0
+1694,2026-10-15,South,Bookshelf,Furniture,5354.53,4,5,4.0
+1695,2026-12-08,East,Pen Set,Stationery,147.0,4,0,5.0
+1696,2026-05-16,South,Jeans,Clothing,1550.58,4,5,5.0
+1697,2026-10-05,North,Notebook Pack,Stationery,245.01,1,10,3.0
+1698,2026-06-02,North,Jeans,Clothing,1493.55,4,0,5.0
+1699,2026-02-16,North,Jacket,Clothing,3014.95,4,5,5.0
+1700,2026-02-13,South,Study Table,Furniture,9496.31,2,20,4.0
+1701,2026-11-08,West,Office Chair,Furniture,7668.51,3,5,4.0
+1702,2026-10-18,North,Bookshelf,Furniture,4944.37,5,5,4.0
+1703,2026-03-22,South,Smartphone,Electronics,17432.33,3,5,1.0
+1704,2026-11-02,East,Pen Set,Stationery,146.21,4,0,5.0
+1705,2026-01-26,North,Study Table,Furniture,8341.0,3,0,4.0
+1706,2026-04-14,North,Jeans,Clothing,1439.08,4,10,4.0
+1707,2026-09-15,South,Notebook Pack,Stationery,229.32,4,0,
+1708,2026-04-21,East,Notebook Pack,Stationery,246.39,4,0,2.0
+1709,2026-09-24,South,T-Shirt,Clothing,560.08,4,0,3.0
+1710,2026-11-16,East,T-Shirt,Clothing,581.57,5,15,
+1711,2026-01-25,West,Pen Set,Stationery,158.81,2,0,4.0
+1712,2026-01-09,East,Jacket,Clothing,2847.56,5,10,5.0
+1713,2026-12-10,West,Notebook Pack,Stationery,255.59,4,0,4.0
+1714,2026-07-09,East,Pen Set,Stationery,162.04,3,5,4.0
+1715,2026-07-04,West,Notebook Pack,Stationery,253.35,2,0,
+1716,2026-10-27,West,Smartphone,Electronics,16897.65,3,0,2.0
+1717,2026-10-13,East,Jeans,Clothing,1453.43,4,5,4.0
+1718,2026-09-09,West,Headphones,Electronics,2545.18,2,10,5.0
+1719,2026-07-31,West,Jacket,Clothing,3003.97,2,0,3.0
+1720,2026-03-01,South,Pen Set,Stationery,139.46,5,5,3.0
+1721,2026-08-17,East,Jeans,Clothing,1484.04,3,5,3.0
+1722,2026-09-01,South,T-Shirt,Clothing,605.17,4,0,3.0
+1723,2026-02-11,West,Laptop,Electronics,52440.66,1,5,4.0
+1724,2026-05-18,South,Pen Set,Stationery,153.37,1,0,3.0
+1725,2026-10-16,West,Headphones,Electronics,2285.08,5,5,4.0
+1726,2026-08-14,West,Headphones,Electronics,2418.3,1,0,2.0
+1727,2026-02-19,West,Office Chair,Furniture,7425.99,4,5,1.0
+1728,2026-10-07,North,Headphones,Electronics,2379.64,5,0,3.0
+1729,2026-10-26,East,T-Shirt,Clothing,612.62,3,5,3.0
+1730,2026-06-18,East,Jeans,Clothing,1473.01,5,5,5.0
+1731,2026-12-17,West,Bookshelf,Furniture,4816.46,3,15,3.0
+1732,2026-07-10,West,Headphones,Electronics,2708.07,5,5,
+1733,2026-11-21,South,Headphones,Electronics,2421.63,2,15,3.0
+1734,2026-03-20,South,T-Shirt,Clothing,568.4,3,0,4.0
+1735,2026-06-13,North,Headphones,Electronics,2704.65,2,0,4.0
+1736,2026-02-20,West,Notebook Pack,Stationery,262.3,4,0,5.0
+1737,2026-07-29,North,Smartphone,Electronics,18654.48,1,5,4.0
+1738,2026-03-10,East,Bookshelf,Furniture,4549.53,5,10,4.0
+1739,2026-06-29,West,T-Shirt,Clothing,555.74,1,15,4.0
+1740,2026-05-06,South,T-Shirt,Clothing,616.6,2,5,5.0
+1741,2026-03-09,North,Laptop,Electronics,51803.76,3,10,4.0
+1742,2026-11-07,North,Headphones,Electronics,2362.82,1,0,3.0
+1743,2026-07-06,West,Pen Set,Stationery,158.37,3,0,5.0
+1744,2026-12-12,South,Laptop,Electronics,52645.17,5,10,5.0
+1745,2026-03-14,North,Jeans,Clothing,1371.48,5,0,4.0
+1746,2026-05-28,East,Jeans,Clothing,1360.93,1,0,5.0
+1747,2026-03-23,North,Bookshelf,Furniture,4943.18,3,20,5.0
+1748,2026-10-23,West,T-Shirt,Clothing,614.06,3,20,3.0
+1749,2026-06-01,South,Notebook Pack,Stationery,268.44,1,10,5.0
+1750,2026-12-22,North,Notebook Pack,Stationery,230.54,4,0,4.0
+1751,2026-03-31,North,Study Table,Furniture,8454.01,3,15,4.0
+1752,2026-01-30,South,Bookshelf,Furniture,5029.8,4,0,4.0
+1753,2026-08-01,South,Office Chair,Furniture,6809.75,2,5,5.0
+1754,2026-08-26,East,T-Shirt,Clothing,597.9,2,0,4.0
+1755,2026-12-28,South,Notebook Pack,Stationery,271.21,4,15,4.0
+1756,2026-11-15,South,Office Chair,Furniture,7062.85,4,15,2.0
+1757,2026-11-19,North,Bookshelf,Furniture,4915.12,1,10,4.0
+1758,2026-08-20,North,Pen Set,Stationery,164.68,2,0,5.0
+1759,2026-11-02,West,Headphones,Electronics,2282.61,3,5,5.0
+1760,2026-06-06,North,T-Shirt,Clothing,651.85,5,0,2.0
+1761,2026-02-18,West,Notebook Pack,Stationery,250.08,2,15,5.0
+1762,2026-06-07,South,Smartphone,Electronics,18013.52,2,0,5.0
+1763,2026-05-14,North,Headphones,Electronics,2710.98,5,0,4.0
+1764,2026-10-06,North,Headphones,Electronics,2503.66,4,10,1.0
+1765,2026-03-16,North,Pen Set,Stationery,148.15,5,5,4.0
+1766,2026-07-15,West,Laptop,Electronics,52497.37,4,15,2.0
+1767,2026-05-15,South,Smartphone,Electronics,18571.74,5,0,4.0
+1768,2026-12-29,South,Laptop,Electronics,55766.1,1,15,4.0
+1769,2026-06-24,East,Headphones,Electronics,2357.17,2,0,5.0
+1770,2026-12-16,East,Jacket,Clothing,3125.65,2,0,4.0
+1771,2026-08-30,West,Office Chair,Furniture,7201.72,1,5,5.0
+1772,2026-01-15,West,Jeans,Clothing,1469.2,4,0,5.0
+1773,2026-03-16,East,Jeans,Clothing,1351.32,4,5,
+1774,2026-09-15,West,Notebook Pack,Stationery,247.33,1,0,3.0
+1775,2026-07-18,West,Laptop,Electronics,49566.64,1,0,5.0
+1776,2026-11-27,South,Notebook Pack,Stationery,228.75,1,10,5.0
+1777,2026-07-10,East,Jacket,Clothing,2958.37,3,0,4.0
+1778,2026-11-26,North,Smartphone,Electronics,16494.91,3,10,4.0
+1779,2026-05-22,East,Notebook Pack,Stationery,238.78,2,10,4.0
+1780,2026-01-17,West,Notebook Pack,Stationery,257.77,5,0,5.0
+1781,2026-04-24,North,Office Chair,Furniture,6732.06,2,10,5.0
+1782,2026-12-08,West,Pen Set,Stationery,164.93,3,0,2.0
+1783,2026-10-06,West,T-Shirt,Clothing,649.96,3,0,3.0
+1784,2026-11-02,North,Jacket,Clothing,3051.19,2,0,3.0
+1785,2026-11-29,South,Pen Set,Stationery,164.01,5,15,5.0
+1786,2026-11-07,West,T-Shirt,Clothing,644.16,5,5,5.0
+1787,2026-04-14,West,Notebook Pack,Stationery,240.94,1,5,5.0
+1788,2026-01-22,North,Bookshelf,Furniture,5249.6,3,20,2.0
+1789,2026-01-02,South,Notebook Pack,Stationery,231.84,1,0,4.0
+1790,2026-11-01,East,Jacket,Clothing,3110.73,3,15,3.0
+1791,2026-12-08,North,Office Chair,Furniture,6987.51,4,10,4.0
+1792,2026-02-26,South,T-Shirt,Clothing,542.02,3,20,3.0
+1793,2026-09-21,North,Bookshelf,Furniture,4774.23,2,15,5.0
+1794,2026-07-15,North,Headphones,Electronics,2727.69,2,20,3.0
+1795,2026-01-26,South,Laptop,Electronics,52974.15,2,0,4.0
+1796,2026-10-13,East,T-Shirt,Clothing,561.77,2,10,5.0
+1797,2026-11-15,East,Laptop,Electronics,51562.85,2,15,4.0
+1798,2026-11-08,East,Smartphone,Electronics,17925.17,4,10,2.0
+1799,2026-11-04,South,Notebook Pack,Stationery,267.13,1,0,5.0
+1800,2026-05-25,North,Notebook Pack,Stationery,262.9,1,20,4.0
+1801,2026-10-17,North,Notebook Pack,Stationery,246.84,3,0,4.0
+1802,2026-06-12,North,Bookshelf,Furniture,4708.73,4,5,4.0
+1803,2026-12-28,South,Pen Set,Stationery,136.38,2,5,5.0
+1804,2026-01-24,North,Jeans,Clothing,1488.79,2,0,4.0
+1805,2026-03-04,North,Headphones,Electronics,2657.39,4,10,4.0
+1806,2026-12-20,North,Smartphone,Electronics,18826.86,2,0,4.0
+1807,2026-04-16,East,Notebook Pack,Stationery,245.43,4,10,2.0
+1808,2026-04-24,East,Smartphone,Electronics,18340.93,1,15,5.0
+1809,2026-10-16,West,Jeans,Clothing,1480.87,1,0,3.0
+1810,2026-03-11,West,Pen Set,Stationery,152.37,3,10,4.0
+1811,2026-07-07,South,Laptop,Electronics,55192.56,2,0,4.0
+1812,2026-11-09,North,Laptop,Electronics,56990.63,4,15,3.0
+1813,2026-03-14,South,Pen Set,Stationery,150.23,3,20,4.0
+1814,2026-12-18,North,Jeans,Clothing,1632.18,2,0,4.0
+1815,2026-03-14,South,Headphones,Electronics,2464.01,1,10,3.0
+1816,2026-02-04,South,Pen Set,Stationery,135.48,1,5,3.0
+1817,2026-09-03,South,Pen Set,Stationery,142.09,4,5,5.0
+1818,2026-11-13,North,Jeans,Clothing,1500.18,2,10,5.0
+1819,2026-02-16,East,Jacket,Clothing,3024.34,3,5,4.0
+1820,2026-09-16,West,Study Table,Furniture,9094.29,5,10,4.0
+1821,2026-11-07,East,Headphones,Electronics,2607.28,5,0,2.0
+1822,2026-11-12,East,Jeans,Clothing,1432.39,2,0,1.0
+1823,2026-02-16,South,Study Table,Furniture,9296.83,1,15,4.0
+1824,2026-10-10,North,Jacket,Clothing,3122.42,4,0,5.0
+1825,2026-08-14,East,Notebook Pack,Stationery,245.56,4,5,5.0
+1826,2026-11-04,South,Laptop,Electronics,53923.86,2,0,4.0
+1827,2026-05-13,North,Jeans,Clothing,1403.68,3,15,5.0
+1828,2026-12-11,South,Office Chair,Furniture,6879.58,1,5,
+1829,2026-08-17,West,Pen Set,Stationery,158.6,4,5,3.0
+1830,2026-02-16,East,Office Chair,Furniture,7572.56,4,0,4.0
+1831,2026-12-03,South,Jacket,Clothing,3056.17,2,5,3.0
+1832,2026-10-18,East,Jeans,Clothing,1439.81,3,20,5.0
+1833,2026-04-20,South,T-Shirt,Clothing,621.87,2,5,4.0
+1834,2026-07-19,South,Jacket,Clothing,3144.09,1,5,4.0
+1835,2026-05-22,North,Notebook Pack,Stationery,241.61,1,10,4.0
+1836,2026-07-18,South,Jeans,Clothing,1597.96,5,0,5.0
+1837,2026-12-19,East,Notebook Pack,Stationery,228.68,3,5,4.0
+1838,2026-11-25,North,Pen Set,Stationery,135.32,1,0,4.0
+1839,2026-03-20,West,T-Shirt,Clothing,554.76,1,0,3.0
+1840,2026-11-13,North,Jeans,Clothing,1396.8,2,10,5.0
+1841,2026-06-09,East,Laptop,Electronics,59168.22,5,15,4.0
+1842,2026-11-30,East,Notebook Pack,Stationery,246.25,2,15,3.0
+1843,2026-10-06,East,Jeans,Clothing,1432.48,5,15,5.0
+1844,2026-06-26,East,T-Shirt,Clothing,591.49,3,5,2.0
+1845,2026-06-16,West,Headphones,Electronics,2447.42,4,0,3.0
+1846,2026-10-10,South,Pen Set,Stationery,144.04,4,10,4.0
+1847,2026-11-11,East,T-Shirt,Clothing,556.55,1,20,4.0
+1848,2026-05-22,East,Notebook Pack,Stationery,257.8,1,10,4.0
+1849,2026-11-06,North,Smartphone,Electronics,16691.78,5,5,3.0
+1850,2026-10-04,North,Pen Set,Stationery,158.26,5,10,3.0
+1851,2026-10-11,South,Smartphone,Electronics,16926.08,1,10,1.0
+1852,2026-05-23,North,Smartphone,Electronics,18832.94,4,15,3.0
+1853,2026-02-11,South,Notebook Pack,Stationery,265.28,5,10,5.0
+1854,2026-02-02,South,Pen Set,Stationery,138.76,5,5,4.0
+1855,2026-09-22,East,Office Chair,Furniture,6421.44,2,0,4.0
+1856,2026-01-29,North,T-Shirt,Clothing,653.95,5,5,4.0
+1857,2026-07-27,West,Notebook Pack,Stationery,248.15,4,0,5.0
+1858,2026-10-12,South,Pen Set,Stationery,153.91,5,20,3.0
+1859,2026-09-22,East,T-Shirt,Clothing,542.79,1,5,3.0
+1860,2026-06-12,North,Jeans,Clothing,1433.61,4,5,4.0
+1861,2026-03-12,South,Notebook Pack,Stationery,250.27,1,0,4.0
+1862,2026-11-06,North,Notebook Pack,Stationery,269.31,2,10,5.0
+1863,2026-11-01,East,Notebook Pack,Stationery,238.57,1,5,5.0
+1864,2026-08-12,South,Jeans,Clothing,1582.56,3,0,5.0
+1865,2026-02-01,West,Headphones,Electronics,2581.11,5,15,3.0
+1866,2026-01-13,South,Pen Set,Stationery,138.46,4,0,
+1867,2026-04-26,South,Pen Set,Stationery,143.8,2,5,3.0
+1868,2026-02-27,North,Notebook Pack,Stationery,236.89,3,0,5.0
+1869,2026-11-11,East,Headphones,Electronics,2471.26,2,5,5.0
+1870,2026-03-17,South,Smartphone,Electronics,18487.2,4,10,5.0
+1871,2026-04-14,South,Notebook Pack,Stationery,246.67,2,15,3.0
+1872,2026-12-23,North,Laptop,Electronics,52189.9,1,0,5.0
+1873,2026-10-26,North,Pen Set,Stationery,155.88,3,20,4.0
+1874,2026-03-21,North,T-Shirt,Clothing,610.14,5,10,5.0
+1875,2026-05-20,West,Notebook Pack,Stationery,250.97,3,0,4.0
+1876,2026-07-08,South,Pen Set,Stationery,151.63,2,0,3.0
+1877,2026-08-31,North,T-Shirt,Clothing,566.63,1,0,2.0
+1878,2026-12-08,West,Bookshelf,Furniture,5180.43,5,15,5.0
+1879,2026-11-14,North,Jacket,Clothing,2932.5,4,0,4.0
+1880,2026-12-23,South,Jeans,Clothing,1459.04,1,5,4.0
+1881,2026-01-15,East,T-Shirt,Clothing,557.97,1,10,4.0
+1882,2026-03-28,West,Jacket,Clothing,3058.1,1,15,4.0
+1883,2026-07-25,East,Pen Set,Stationery,153.08,2,10,5.0
+1884,2026-10-14,South,T-Shirt,Clothing,580.84,5,10,2.0
+1885,2026-10-08,West,Smartphone,Electronics,19295.46,1,0,2.0
+1886,2026-02-26,North,T-Shirt,Clothing,641.45,5,15,5.0
+1887,2026-12-07,West,T-Shirt,Clothing,553.09,1,0,4.0
+1888,2026-10-11,West,Headphones,Electronics,2597.52,4,0,3.0
+1889,2026-02-24,West,Smartphone,Electronics,17617.81,2,20,1.0
+1890,2026-10-18,North,Notebook Pack,Stationery,274.99,5,0,3.0
+1891,2026-02-24,North,Bookshelf,Furniture,4725.02,3,0,3.0
+1892,2026-07-27,East,Pen Set,Stationery,143.42,2,10,1.0
+1893,2026-05-13,South,Office Chair,Furniture,6918.95,2,0,3.0
+1894,2026-10-20,South,Headphones,Electronics,2384.36,5,0,5.0
+1895,2026-04-06,West,Notebook Pack,Stationery,259.6,3,10,5.0
+1896,2026-07-16,East,Pen Set,Stationery,149.43,2,10,5.0
+1897,2026-08-29,South,Study Table,Furniture,8497.58,4,10,4.0
+1898,2026-08-17,South,Smartphone,Electronics,18022.95,3,0,3.0
+1899,2026-10-18,North,Smartphone,Electronics,19399.64,4,5,5.0
+1900,2026-03-15,North,Jeans,Clothing,1587.72,3,15,5.0
+1901,2026-07-05,,T-Shirt,Clothing,599.86,1,0,4.0
+1902,2026-10-20,West,Office Chair,Furniture,6703.89,1,0,3.0
+1903,2026-11-12,East,Headphones,Electronics,2339.94,1,0,4.0
+1904,2026-08-14,South,Jeans,Clothing,1613.51,3,5,4.0
+1905,2026-08-26,South,Pen Set,Stationery,156.31,3,0,4.0
+1906,2026-11-12,East,Jacket,Clothing,3043.3,4,10,1.0
+1907,2026-08-17,West,Jeans,Clothing,1613.83,5,20,5.0
+1908,2026-12-13,West,Headphones,Electronics,2310.85,1,0,4.0
+1909,2026-02-16,South,Office Chair,Furniture,7255.49,5,10,
+1910,2026-05-07,West,Study Table,Furniture,8490.08,5,0,3.0
+1911,2026-02-10,South,Notebook Pack,Stationery,231.03,4,0,5.0
+1912,2026-02-03,South,Pen Set,Stationery,148.97,3,10,5.0
+1913,2026-06-22,West,Pen Set,Stationery,146.62,1,5,2.0
+1914,2026-03-24,South,Pen Set,Stationery,163.24,1,20,4.0
+1915,2026-05-29,South,Pen Set,Stationery,144.72,1,5,4.0
+1916,2026-10-01,South,Pen Set,Stationery,159.45,4,0,5.0
+1917,2026-08-15,South,Headphones,Electronics,2624.41,3,5,3.0
+1918,2026-12-12,South,Headphones,Electronics,2583.96,1,0,5.0
+1919,2026-11-11,East,Bookshelf,Furniture,5420.4,1,15,4.0
+1920,2026-05-19,South,Jeans,Clothing,1472.38,1,10,2.0
+1921,2026-04-29,North,Headphones,Electronics,2444.84,4,0,2.0
+1922,2026-10-09,West,Notebook Pack,Stationery,233.05,4,5,3.0
+1923,2026-02-15,South,Jacket,Clothing,2865.46,4,10,3.0
+1924,2026-11-29,West,Jeans,Clothing,1613.93,1,10,4.0
+1925,2026-06-04,North,Smartphone,Electronics,17907.78,1,0,5.0
+1926,2026-03-08,South,Office Chair,Furniture,6777.89,1,0,3.0
+1927,2026-11-15,South,Smartphone,Electronics,16978.0,4,0,5.0
+1928,2026-04-28,West,Notebook Pack,Stationery,249.25,4,0,3.0
+1929,2026-03-09,North,Jeans,Clothing,1565.0,2,5,4.0
+1930,2026-08-27,West,Notebook Pack,Stationery,239.33,1,0,5.0
+1931,2026-03-05,South,Study Table,Furniture,9463.89,2,5,5.0
+1932,2026-09-03,East,T-Shirt,Clothing,615.57,5,5,4.0
+1933,2026-03-01,South,T-Shirt,Clothing,634.51,1,0,5.0
+1934,2026-06-08,North,Notebook Pack,Stationery,237.55,4,15,3.0
+1935,2026-10-22,South,Notebook Pack,Stationery,256.55,3,5,1.0
+1936,2026-03-25,,Smartphone,Electronics,16753.45,1,0,4.0
+1937,2026-10-08,South,Pen Set,Stationery,145.91,5,5,2.0
+1938,2026-09-21,East,Headphones,Electronics,2612.18,3,0,4.0
+1939,2026-11-26,South,Pen Set,Stationery,153.95,4,15,3.0
+1940,2026-03-03,North,Headphones,Electronics,2343.93,1,5,
+1941,2026-09-19,North,Study Table,Furniture,9645.02,2,5,5.0
+1942,2026-12-08,North,Notebook Pack,Stationery,227.67,4,15,5.0
+1943,2026-10-06,North,Smartphone,Electronics,18342.78,4,15,5.0
+1944,2026-03-10,East,T-Shirt,Clothing,658.06,1,15,3.0
+1945,2026-10-28,North,T-Shirt,Clothing,603.78,4,0,2.0
+1946,2026-02-09,West,Office Chair,Furniture,7420.94,5,0,4.0
+1947,2026-10-16,North,Notebook Pack,Stationery,254.76,4,10,4.0
+1948,2026-07-01,North,Notebook Pack,Stationery,264.15,2,5,4.0
+1949,2026-07-13,West,Pen Set,Stationery,154.67,5,10,4.0
+1950,2026-07-09,North,Bookshelf,Furniture,5191.13,4,10,4.0
+1951,2026-01-12,South,Jeans,Clothing,1418.34,1,0,3.0
+1952,2026-07-05,West,Office Chair,Furniture,7338.55,1,0,3.0
+1953,2026-12-08,West,Office Chair,Furniture,6633.07,5,5,4.0
+1954,2026-06-09,East,Smartphone,Electronics,19730.3,2,0,
+1955,2026-04-12,North,Pen Set,Stationery,141.83,1,10,5.0
+1956,2026-12-30,East,Pen Set,Stationery,142.1,3,10,4.0
+1957,2026-02-06,West,Notebook Pack,Stationery,267.93,3,5,5.0
+1958,2026-11-13,West,Jeans,Clothing,1422.9,3,10,5.0
+1959,2026-07-07,North,Jeans,Clothing,1458.27,4,5,2.0
+1960,2026-06-24,South,Jeans,Clothing,1564.39,5,10,4.0
+1961,2026-12-03,South,Jeans,Clothing,1397.62,4,0,4.0
+1962,2026-06-03,North,T-Shirt,Clothing,559.09,1,10,4.0
+1963,2026-11-20,East,Headphones,Electronics,2493.18,1,10,1.0
+1964,2026-01-25,North,Headphones,Electronics,2371.85,1,0,5.0
+1965,2026-09-25,South,Pen Set,Stationery,142.07,2,5,5.0
+1966,2026-08-05,North,Jeans,Clothing,1352.77,2,15,1.0
+1967,2026-03-29,South,Pen Set,Stationery,146.11,5,0,3.0
+1968,2026-03-25,North,Smartphone,Electronics,17345.7,2,10,3.0
+1969,2026-09-20,South,Jeans,Clothing,1359.35,1,20,5.0
+1970,2026-08-21,North,Smartphone,Electronics,18436.44,5,15,4.0
+1971,2026-08-12,,Office Chair,Furniture,7177.32,2,5,3.0
+1972,2026-01-19,North,Laptop,Electronics,50278.81,5,10,5.0
+1973,2026-08-07,South,Headphones,Electronics,2408.52,4,20,4.0
+1974,2026-12-25,North,Pen Set,Stationery,161.18,5,5,4.0
+1975,2026-01-07,North,Bookshelf,Furniture,5082.17,5,0,4.0
+1976,2026-11-03,North,Jacket,Clothing,2947.18,1,0,4.0
+1977,2026-06-30,North,T-Shirt,Clothing,595.81,4,10,4.0
+1978,2026-11-24,North,T-Shirt,Clothing,564.99,3,5,3.0
+1979,2026-04-14,South,Jeans,Clothing,1593.56,4,0,4.0
+1980,2026-06-23,East,Smartphone,Electronics,19490.42,4,0,5.0
+1981,2026-09-19,North,Pen Set,Stationery,162.32,3,10,4.0
+1982,2026-01-23,South,Notebook Pack,Stationery,236.2,2,5,5.0
+1983,2026-11-26,East,Notebook Pack,Stationery,240.54,5,15,4.0
+1984,2026-10-28,North,T-Shirt,Clothing,559.27,4,10,5.0
+1985,2026-09-20,South,Smartphone,Electronics,17305.92,5,20,3.0
+1986,2026-08-25,North,Pen Set,Stationery,144.98,2,15,5.0
+1987,2026-09-30,North,T-Shirt,Clothing,615.97,5,0,3.0
+1988,2026-10-13,South,Headphones,Electronics,2344.82,2,10,
+1989,2026-11-22,West,T-Shirt,Clothing,650.33,3,0,3.0
+1990,2026-06-06,West,Notebook Pack,Stationery,230.15,5,20,1.0
+1991,2026-06-16,West,Jacket,Clothing,2704.13,2,0,5.0
+1992,2026-08-21,,Notebook Pack,Stationery,267.75,2,10,5.0
+1993,2026-11-20,North,Notebook Pack,Stationery,260.19,5,15,5.0
+1994,2026-11-09,South,Office Chair,Furniture,6797.5,5,0,2.0
+1995,2026-10-09,North,Pen Set,Stationery,152.86,2,15,5.0
+1996,2026-08-19,North,T-Shirt,Clothing,566.83,2,0,5.0
+1997,2026-04-21,North,Jacket,Clothing,2801.03,2,5,4.0
+1998,2026-05-07,South,Laptop,Electronics,54682.64,1,5,4.0
+1999,2026-06-08,South,Pen Set,Stationery,145.6,3,0,4.0
+2000,2026-08-30,North,Study Table,Furniture,9207.41,2,5,1.0
+1508,2026-08-15,West,Notebook Pack,Stationery,234.39,5,15,2.0
+1819,2026-02-16,East,Jacket,Clothing,3024.34,3,5,4.0
+1453,2026-02-04,North,Notebook Pack,Stationery,257.67,5,5,2.0
+1369,2026-03-01,North,Bookshelf,Furniture,4646.62,2,0,4.0
+1243,2026-11-25,West,Office Chair,Furniture,6966.8,3,10,2.0
+1930,2026-08-27,West,Notebook Pack,Stationery,239.33,1,0,5.0
+1263,2026-01-12,North,Bookshelf,Furniture,4783.14,5,10,5.0
+1811,2026-07-07,South,Laptop,Electronics,55192.56,2,0,4.0
+1319,2026-11-07,North,Study Table,Furniture,9636.54,1,0,3.0
+1050,2026-08-29,North,Headphones,Electronics,2608.76,4,5,3.0
+1447,2026-10-10,East,Pen Set,Stationery,146.44,3,0,5.0
+1143,2026-12-18,West,Pen Set,Stationery,136.0,3,10,3.0
